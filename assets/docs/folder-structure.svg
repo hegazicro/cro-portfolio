@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="280" viewBox="0 0 680 280" fill="none">
+  <rect width="680" height="280" rx="14" fill="#111111" stroke="#292929"/>
+  <text x="340" y="36" text-anchor="middle" fill="#FFFFFF" font-family="sans-serif" font-size="16" font-weight="700">هيكل مجلد المشروع الجديد</text>
+  <rect x="60" y="64" width="210" height="44" rx="8" fill="#161616" stroke="#189312"/>
+  <text x="165" y="91" text-anchor="middle" fill="#FFFFFF" font-family="monospace" font-size="14">projects/</text>
+  <path d="M165 108V148H220" stroke="#189312" stroke-width="2"/>
+  <rect x="220" y="126" width="210" height="44" rx="8" fill="#161616" stroke="#292929"/>
+  <text x="325" y="153" text-anchor="middle" fill="#FFFFFF" font-family="monospace" font-size="14">project-new/</text>
+  <path d="M325 170V205H380" stroke="#292929" stroke-width="2"/>
+  <path d="M325 170V245H380" stroke="#292929" stroke-width="2"/>
+  <rect x="380" y="186" width="220" height="36" rx="8" fill="#161616" stroke="#189312"/>
+  <text x="490" y="209" text-anchor="middle" fill="#189312" font-family="monospace" font-size="13">index.html</text>
+  <rect x="380" y="230" width="220" height="36" rx="8" fill="#161616" stroke="#292929"/>
+  <text x="490" y="253" text-anchor="middle" fill="#A0A0A0" font-family="monospace" font-size="13">images/cover.webp</text>
+</svg>

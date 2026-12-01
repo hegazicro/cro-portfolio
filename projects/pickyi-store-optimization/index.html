@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#080808" />
+  <title>PICKYI Store Redesign &amp; CRO Optimization | Case Study</title>
+  <meta name="description" content="A CRO case study showcasing PICKYI&#39;s e-commerce store optimization, including product page restructuring, improved pricing and variant selection, and image optimization that reduced product image assets from over 1.6GB to approximately 100MB." />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://mohamedhegazi.me/projects/pickyi-store-optimization/" />
+  <meta property="og:type" content="article" />
+  <meta property="og:locale" content="ar_EG" />
+  <meta property="og:title" content="PICKYI Store Redesign &amp; CRO Optimization | Case Study" />
+  <meta property="og:description" content="A CRO case study showcasing PICKYI&#39;s e-commerce store optimization, including product page restructuring, improved pricing and variant selection, and image optimization that reduced product image assets from over 1.6GB to approximately 100MB." />
+  <meta property="og:url" content="https://mohamedhegazi.me/projects/pickyi-store-optimization/" />
+  <link rel="stylesheet" href="../../assets/fonts/fonts.css" />
+  <link rel="stylesheet" href="../../css/main.css" />
+  <script type="module" src="../../js/project-header.js" defer></script>
+  <link rel="stylesheet" href="../../css/project-lightbox.css" />
+  <script type="module" src="../../js/project-lightbox.js" defer></script>
+
+  <style>
+    .pb-img-frame {
+      display: flex;
+      flex-direction: column;
+      flex: 0 0 auto;
+      width: 100%;
+      height: auto;
+      max-width: 100%;
+    }
+    .pb-img-frame .project-card__media {
+      max-width: 100%;
+      aspect-ratio: auto;
+      height: auto;
+      min-height: 0;
+      flex: 0 0 auto;
+      background-color: transparent;
+      border-bottom: 0;
+    }
+    .pb-img-frame .project-card__img {
+      display: block;
+      max-width: 100%;
+      height: auto;
+    }
+    
+    .pb-feature-section { width: 100%; border-top: 1px solid var(--border-subtle); }
+    .pb-feature-media { margin-bottom: clamp(1.5rem, 3vw, 2.25rem); }
+    .pb-feature-grid {
+      display: grid;
+      grid-template-columns: repeat(var(--pb-fg-cols, 3), minmax(0, 1fr));
+      gap: var(--pb-fg-gap, 1.25rem);
+      width: 100%;
+    }
+    .pb-feature-card {
+      padding: clamp(1.15rem, 2vw, 1.5rem);
+      display: flex;
+      flex-direction: column;
+      gap: 0.55rem;
+      height: 100%;
+    }
+    .pb-feature-card__icon {
+      width: 34px;
+      height: 34px;
+      border-radius: 10px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      background: rgba(16, 185, 129, 0.12);
+      border: 1px solid rgba(16, 185, 129, 0.28);
+      color: var(--accent-green, #10b981);
+      margin-bottom: 0.25rem;
+    }
+    .pb-feature-card__icon svg { width: 18px; height: 18px; }
+    .pb-feature-card__title { margin: 0; font-size: clamp(1rem, 1.3vw, 1.12rem); font-weight: 700; color: var(--text-primary); line-height: 1.4; }
+    .pb-feature-card__desc { margin: 0; font-size: 0.94rem; line-height: 1.7; color: var(--text-secondary); }
+    @media (max-width: 1024px) {
+      .pb-feature-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+    @media (max-width: 640px) {
+      .pb-feature-grid { grid-template-columns: minmax(0, 1fr); }
+    }
+
+    .project-card__media {
+      overflow: hidden;
+      border-radius: 16px;
+    }
+    .project-card__img {
+      display: block;
+      width: 100%;
+      height: 100%;
+      border-radius: inherit;
+    }
+    .analytics-results-media {
+      aspect-ratio: auto !important;
+      height: auto !important;
+      overflow: hidden;
+      border-radius: 16px;
+      background: #fff;
+    }
+    .analytics-results-media .project-card__img {
+      width: 100%;
+      height: auto;
+      object-fit: contain;
+      object-position: center;
+      border-radius: inherit;
+    }
+  </style>
+</head>
+<body data-lightbox-enabled="true">
+  <header id="project-header" class="site-header site-header--project">
+    <div class="container header-inner">
+      <a href="../../index.html" class="brand-mark" aria-label="محمد حجازي - الرئيسية">
+        <span class="brand-dot" aria-hidden="true"></span>
+        <span>محمد حجــــازي</span>
+      </a>
+      <div class="header-actions">
+        <a href="https://wa.me/201206097481?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%85%D8%AD%D9%85%D8%AF%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D8%B7%D9%84%D8%A8%20%D8%AA%D8%AD%D9%84%D9%8A%D9%84%20%D9%85%D8%AC%D8%A7%D9%86%D9%8A%20%D9%84%D9%85%D9%88%D9%82%D8%B9%D9%8A."
+           target="_blank" rel="noopener noreferrer" class="btn btn--primary btn--header-cta">
+          اطلب تحليل مجاني لموقعك
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <article class="section">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-eyebrow">
+            <span class="section-index">01</span>
+            <span class="ar-eyebrow-label">CRO · 2026</span>
+          </div>
+          <h1 class="section-title kashida-heading">إعادة تصميم وتحسين تجربة متجر Pickyi</h1>
+          <p class="section-subtitle">تحسين تجربة التسوق لمتجر PICKYI من خلال إعادة هيكلة صفحة المنتج، وتطوير عرض الأسعار والخصومات والمتغيرات، إلى جانب تحسين أداء الموقع وضغط صور المنتجات.</p>
+        </div>
+
+        <div class="bento-grid">
+          <div class="bento-card project-card bento-span-12">
+            <div class="pb-img-frame" style="width: 100%; display: flex; flex-direction: column; flex: 0 0 auto; height: auto; direction: ltr; align-items: center;"><div class="project-card__media" style="overflow: hidden; max-width: 100%; min-height: 0; flex: 0 0 auto; width: 100%; aspect-ratio: 16 / 7;">
+              <img src="images/Pickyi-1.webp" alt="إعادة تصميم وتحسين تجربة متجر PICKYI" class="project-card__img" style="display: block; max-width: 100%; width: 100%; height: 100%; object-fit: cover; object-position: 50% 50%;" loading="lazy" />
+            </div></div>
+          </div>
+
+          <section class="bento-card bento-card--featured bento-span-6">
+            <span class="ar-eyebrow-label">التحدي</span>
+            <h2 class="card-title">تحدي المشروع</h2>
+            <p class="card-body">كان متجر PICKYI يعمل بالفعل ويستقبل زيارات ويحقق معدل تحويل مقبولًا، لكن تجربة التسوق كانت تحتاج إلى تحسين. تمثلت أبرز التحديات في طريقة عرض معلومات السعر والخصومات، وتنظيم خيارات المتغيرات، بالإضافة إلى الحجم الكبير لصور المنتجات الذي تجاوز 1.6GB، مما أثر على كفاءة تحميل الموقع.</p>
+          </section>
+
+          <section class="bento-card bento-span-6">
+            <span class="ar-eyebrow-label">منهجية التحسين</span>
+            <h2 class="card-title">الحل والتنفيذ</h2>
+            <p class="card-body">تم تنفيذ CRO Audit لتحديد فرص التحسين، وإعادة هيكلة صفحة المنتج لتوضيح المعلومات وتسهيل اتخاذ قرار الشراء. كما تم تحسين عرض الأسعار ونسب الخصم، وإعادة تصميم اختيار المتغيرات وربط كل متغير بصوره لتوفير تجربة اختيار أكثر وضوحًا. وعلى مستوى الأداء، تمت معالجة صور المنتجات وضغطها، مما ساهم في تقليل حجمها الإجمالي من أكثر من 1.6GB إلى حوالي 100MB.</p>
+          </section>
+
+          <section class="bento-card bento-span-6">
+            <span class="ar-eyebrow-label">قبل تحسين الـ UI</span>
+            <h2 class="card-title">واجهة لا توضح تفاصيل المنتج بسهولة</h2>
+            <p class="card-body">كانت طريقة عرض المنتجات والمتغيرات ومعلومات السعر تحتاج إلى تنظيم أفضل لتسهيل التصفح والمقارنة واتخاذ قرار الشراء.</p>
+            <div class="pb-img-frame" style="width: 100%; display: flex; flex-direction: column; flex: 0 0 auto; height: auto; direction: ltr; align-items: center;"><div class="project-card__media" style="overflow: hidden; max-width: 100%; min-height: 0; flex: 0 0 auto; width: 100%; aspect-ratio: 16 / 9; margin-top: 1rem;">
+              <img src="images/before.webp" alt="" class="project-card__img" style="display: block; max-width: 100%; width: 100%; height: 100%; object-fit: cover; object-position: 50% 50%;" loading="lazy" />
+            </div></div>
+          </section>
+
+          <section class="bento-card bento-card--featured bento-span-6">
+            <span class="ar-eyebrow-label">بعد تحسين الـ UI</span>
+            <h2 class="card-title">تجربة تسوق أوضح وأسهل</h2>
+            <p class="card-body">تم تحسين عرض المنتجات والأسعار، وربط المتغيرات بصورها، لتسهيل الاختيار ومساعدة المستخدم على اتخاذ قرار الشراء بثقة أكبر.</p>
+            <div class="pb-img-frame" style="width: 100%; display: flex; flex-direction: column; flex: 0 0 auto; height: auto; direction: ltr; align-items: center;"><div class="project-card__media" style="overflow: hidden; max-width: 100%; min-height: 0; flex: 0 0 auto; width: 100%; aspect-ratio: 16 / 9; margin-top: 1rem;">
+              <img src="images/after.webp" alt="" class="project-card__img" style="display: block; max-width: 100%; width: 100%; height: 100%; object-fit: cover; object-position: 50% 50%;" loading="lazy" />
+            </div></div>
+          </section>
+
+          <section class="bento-card bento-span-12">
+            <div class="bento-grid" style="align-items:center; gap:var(--space-4);">
+              <div class="bento-span-6"><div><div class="pb-img-frame" style="width: 100%; display: flex; flex-direction: column; flex: 0 0 auto; height: auto; direction: ltr; align-items: center;"><div class="project-card__media" style="overflow: hidden; max-width: 100%; min-height: 0; flex: 0 0 auto; width: 100%; aspect-ratio: 1 / 1; margin-top: 1.5rem;">
+              <img src="images/01-pickyi-homepage.webp" alt="" class="project-card__img" style="display: block; max-width: 100%; width: 100%; height: 100%; object-fit: cover; object-position: 50% 50%;" loading="lazy" />
+            </div></div></div></div>
+              <div class="bento-span-6"><div>
+            <span class="ar-eyebrow-label">01. إعادة هيكلة الصفحة الرئيسية - Homepage UX</span>
+            <h2 class="card-title">رحلة أوضح للوصول إلى المنتجات واكتشاف المتجر.</h2>
+            <p class="card-body">تم إعادة ترتيب الصفحة الرئيسية لتبدأ بالبانر، يليه الأقسام ثم المنتجات، بدلًا من ظهور الأقسام في نهاية الصفحة. ساعد ذلك المستخدم على اكتشاف المنتجات بشكل أسرع وفهم طبيعة المتجر ومحتوياته من بداية الزيارة.</p></div></div>
+            </div>
+          </section>
+
+          <section class="bento-card bento-span-12">
+            <div class="bento-grid" style="align-items:center; gap:var(--space-4);">
+              <div class="bento-span-6"><div><div class="pb-img-frame" style="width: 100%; display: flex; flex-direction: column; flex: 0 0 auto; height: auto; direction: ltr; align-items: center;"><div class="project-card__media" style="overflow: hidden; max-width: 100%; min-height: 0; flex: 0 0 auto; width: 100%; aspect-ratio: 1 / 1; margin-top: 1.5rem;">
+              <img src="images/02-pickyi-collections.webp" alt="" class="project-card__img" style="display: block; max-width: 100%; width: 100%; height: 100%; object-fit: cover; object-position: 50% 50%;" loading="lazy" />
+            </div></div></div></div>
+              <div class="bento-span-6"><div>
+            <span class="ar-eyebrow-label">02. إعادة تصميم وتحسين تجربة صفحات الكولكشن</span>
+            <h2 class="card-title">تجربة تصفح أكثر سلاسة تتناسب مع طبيعة المنتجات.</h2>
+            <p class="card-body">تم إعادة تصميم واجهة صفحات الكولكشن بالكامل لتتناسب مع طبيعة المنتجات من حيث الألوان والأسلوب البصري. كما تم تحسين آلية تحميل الصور (Image Loading Algorithm)، مما أتاح للمستخدم تصفح مجموعات تضم أكثر من 80 منتجًا بسلاسة واستمرارية دون التأثير على تجربة التصفح.</p></div></div>
+            </div>
+          </section>
+
+          <section class="bento-card bento-span-12">
+            <div class="bento-grid" style="align-items:center; gap:var(--space-4);">
+              <div class="bento-span-6"><div><div class="pb-img-frame" style="width: 100%; display: flex; flex-direction: column; flex: 0 0 auto; height: auto; direction: ltr; align-items: center;"><div class="project-card__media" style="overflow: hidden; max-width: 100%; min-height: 0; flex: 0 0 auto; width: 100%; aspect-ratio: 1 / 1; margin-top: 1.5rem;">
+              <img src="images/03-pickyi-product-page.webp" alt="" class="project-card__img" style="display: block; max-width: 100%; width: 100%; height: 100%; object-fit: cover; object-position: 50% 50%;" loading="lazy" />
+            </div></div></div></div>
+              <div class="bento-span-6"><div>
+            <span class="ar-eyebrow-label">03. إعادة تصميم صفحة المنتج وتحسين تجربة الاختيار</span>
+            <h2 class="card-title">اختيار أسهل وتجربة شراء أكثر وضوحًا.</h2>
+            <p class="card-body">تم إعادة تصميم هيكل المتغيرات لعرض صور المنتجات بدلًا من الخيارات التقليدية، مع ربط كل متغير بصوره داخل الـ Product Gallery لتتحدث الصور تلقائيًا عند اختياره. كما تم تحسين عرض التقييمات، وإضافة شريط تنبيه عند انخفاض المخزون عن 5 قطع لإبراز محدودية الكمية، مما ساهم بشكل واضح في زيادة الإضافة إلى السلة (ATC).</p></div></div>
+            </div>
+          </section>
+
+          <section class="bento-card bento-card--featured bento-span-12">
+            <span class="ar-eyebrow-label">النتائج بفضل الله و كرمه</span>
+            <h2 class="card-title">تحسينات ملموسة في رحلة الشراء.</h2>
+            <p class="card-body">انعكست التحسينات على سلوك المستخدم داخل المتجر، مع تحسن معدل الإضافة إلى السلة وانخفاض معدل الارتداد، بما يعكس تجربة تسوق أكثر وضوحًا وسلاسة.</p>
+            <div class="pb-img-frame" style="width: 100%; display: flex; flex-direction: column; flex: 0 0 auto; height: auto; direction: ltr; align-items: center;"><div class="project-card__media" style="overflow: hidden; max-width: 100%; min-height: 0; flex: 0 0 auto; width: 100%; aspect-ratio: auto; height: auto; background: transparent; border-bottom: 0;">
+              <img src="images/results.webp" alt="تحسينات ملموسة في رحلة الشراء." class="project-card__img" style="display: block; max-width: 100%; width: 100%; height: auto; object-fit: contain; object-position: 50% 50%;" loading="lazy" />
+            </div></div>
+            <ul class="bento-card__points">
+              <li class="bento-card__point">معدل التحويل: زيادة 26%</li>
+              <li class="bento-card__point">الأضافة الي السلة: زادت بنسبة 23%</li>
+              <li class="bento-card__point">الوصول الي صفحة الـ Checkout: زاد بنسبة 12%</li>
+              <li class="bento-card__point">اتمام الشراء: زاد بنسبة 23%</li>
+            </ul>
+          </section>
+        </div>
+
+        
+        <div class="cta-group" style="margin-top: 2.5rem; justify-content: flex-start;">
+          <a href="https://wa.me/201206097481?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%85%D8%AD%D9%85%D8%AF%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D8%B7%D9%84%D8%A8%20%D8%AA%D8%AD%D9%84%D9%8A%D9%84%20%D9%85%D8%AC%D8%A7%D9%86%D9%8A%20%D9%84%D9%85%D9%88%D9%82%D8%B9%D9%8A." target="_blank" rel="noopener noreferrer" class="btn btn--primary">
+            اطلب تحليل مجاني لموقعك
+          </a>
+          <a href="../../projects/index.html" class="btn btn--secondary">العودة للأعمال</a>
+        </div>
+      </div>
+    </article>
+  </main>
+
+  <footer class="brand-footer">
+    <div class="container">
+      <div class="brand-footer__wordmark">محمد حجــــازي</div>
+      <div class="brand-footer__bottom">
+        <span>© 2026 محمد حجازي - جميع الحقوق محفوظة</span>
+        <a href="../../index.html" class="brand-footer__link">العودة إلى الرئيسية</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

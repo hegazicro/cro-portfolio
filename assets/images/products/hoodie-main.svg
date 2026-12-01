@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="600" viewBox="0 0 600 600" fill="none">
+  <defs>
+    <radialGradient id="hBg" cx="50%" cy="42%" r="60%">
+      <stop offset="0%" stop-color="#f8f9fa"/>
+      <stop offset="100%" stop-color="#e5e7eb"/>
+    </radialGradient>
+    <linearGradient id="hBody" x1="300" y1="90" x2="300" y2="520" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#222222"/>
+      <stop offset="100%" stop-color="#0d0d0d"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="600" fill="url(#hBg)"/>
+  <ellipse cx="300" cy="534" rx="145" ry="18" fill="#000000" fill-opacity="0.1"/>
+  <!-- Hood -->
+  <path d="M232 142C232 98 262 78 300 78C338 78 368 98 368 142L350 170H250L232 142Z" fill="#181818" stroke="#333333" stroke-width="2"/>
+  <path d="M254 134C266 106 334 106 346 134C334 156 266 156 254 134Z" fill="#0b0b0b"/>
+  <!-- Shoulders & Sleeves -->
+  <path d="M250 156L164 186L108 358L154 374L198 248V492C198 504 208 514 220 514H380C392 514 402 504 402 492V248L446 374L492 358L436 186L350 156H250Z" fill="url(#hBody)"/>
+  <!-- Ribbed Cuffs & Hem -->
+  <rect x="200" y="484" width="200" height="28" rx="6" fill="#141414" stroke="#2a2a2a"/>
+  <path d="M108 358L154 374L146 394L102 378L108 358Z" fill="#151515"/>
+  <path d="M492 358L446 374L454 394L498 378L492 358Z" fill="#151515"/>
+  <!-- Drawstrings -->
+  <line x1="282" y1="158" x2="280" y2="232" stroke="#d1d5db" stroke-width="4" stroke-linecap="round"/>
+  <line x1="318" y1="158" x2="320" y2="232" stroke="#d1d5db" stroke-width="4" stroke-linecap="round"/>
+  <!-- Kangaroo Pocket -->
+  <path d="M234 348H366L382 436H218L234 348Z" fill="#161616" stroke="#2c2c2c" stroke-width="2"/>
+  <!-- Subtle Minimal Chest Tag -->
+  <rect x="334" y="232" width="24" height="8" rx="3" fill="#189312"/>
+</svg>

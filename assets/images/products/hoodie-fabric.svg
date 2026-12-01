@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="600" viewBox="0 0 600 600" fill="none">
+  <rect width="600" height="600" fill="#eceff3"/>
+  <!-- Close-up Winter Cotton Fleece Texture -->
+  <rect x="80" y="80" width="440" height="440" rx="32" fill="#161616" stroke="#2e2e2e" stroke-width="3"/>
+  <path d="M120 170H480M120 230H480M120 290H480M120 350H480M120 410H480" stroke="#262626" stroke-width="4" stroke-dasharray="10 8"/>
+  <path d="M170 120V480M235 120V480M300 120V480M365 120V480M430 120V480" stroke="#1f1f1f" stroke-width="3" stroke-dasharray="8 10"/>
+  <circle cx="300" cy="300" r="68" fill="#189312" fill-opacity="0.16" stroke="#189312" stroke-width="2.5"/>
+  <text x="300" y="294" text-anchor="middle" fill="#FFFFFF" font-family="sans-serif" font-size="18" font-weight="700">نسيج شتوي</text>
+  <text x="300" y="320" text-anchor="middle" fill="#A0A0A0" font-family="sans-serif" font-size="13">ملمس ناعم ودافئ</text>
+</svg>

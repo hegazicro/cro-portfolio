@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="400" viewBox="0 0 640 400" fill="none">
+  <rect width="640" height="400" fill="#111111"/>
+  <rect x="44" y="36" width="552" height="328" rx="12" fill="#161616" stroke="#292929"/>
+  <rect x="44" y="36" width="552" height="40" rx="12" fill="#1A1A1A"/>
+  <circle cx="72" cy="56" r="5" fill="#292929"/>
+  <circle cx="90" cy="56" r="5" fill="#292929"/>
+  <circle cx="108" cy="56" r="5" fill="#189312"/>
+  <!-- Two-step streamlined checkout wireframe -->
+  <rect x="76" y="102" width="290" height="228" rx="8" fill="#111111" stroke="#292929"/>
+  <rect x="98" y="124" width="130" height="12" rx="4" fill="#FFFFFF" fill-opacity="0.85"/>
+  <rect x="98" y="152" width="246" height="34" rx="6" fill="#161616" stroke="#292929"/>
+  <rect x="98" y="198" width="246" height="34" rx="6" fill="#161616" stroke="#292929"/>
+  <rect x="98" y="244" width="118" height="34" rx="6" fill="#161616" stroke="#292929"/>
+  <rect x="226" y="244" width="118" height="34" rx="6" fill="#161616" stroke="#292929"/>
+  <rect x="98" y="292" width="246" height="24" rx="12" fill="#189312"/>
+  <!-- Order Summary Panel -->
+  <rect x="386" y="102" width="178" height="228" rx="8" fill="#111111" stroke="#292929"/>
+  <rect x="406" y="124" width="90" height="10" rx="4" fill="#A0A0A0" fill-opacity="0.6"/>
+  <rect x="406" y="152" width="138" height="44" rx="6" fill="#161616" stroke="#292929"/>
+  <line x1="406" y1="220" x2="544" y2="220" stroke="#292929"/>
+  <rect x="406" y="238" width="60" height="8" rx="4" fill="#A0A0A0" fill-opacity="0.4"/>
+  <rect x="494" y="238" width="50" height="8" rx="4" fill="#189312"/>
+  <rect x="406" y="278" width="138" height="32" rx="6" fill="#189312" fill-opacity="0.18" stroke="#189312"/>
+</svg>

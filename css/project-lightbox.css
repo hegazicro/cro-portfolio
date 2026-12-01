@@ -1,0 +1,122 @@
+/* Lightweight Image Lightbox for Project Case Studies */
+[data-lightbox-enabled="true"] .project-card__media img:not([data-no-lightbox="true"]) {
+  cursor: zoom-in;
+}
+
+.cro-lightbox {
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+  background: rgba(8, 8, 8, 0.94);
+  backdrop-filter: blur(8px);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 1.5rem;
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity 220ms ease, visibility 220ms ease;
+}
+
+.cro-lightbox.is-open {
+  opacity: 1;
+  visibility: visible;
+}
+
+.cro-lightbox__toolbar {
+  position: fixed;
+  top: 1rem;
+  inset-inline: 1.25rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  z-index: 2;
+  pointer-events: none;
+}
+
+.cro-lightbox__counter,
+.cro-lightbox__actions {
+  pointer-events: auto;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.cro-lightbox__counter {
+  font-size: 0.85rem;
+  color: #a0a0a0;
+  background: rgba(22, 22, 22, 0.85);
+  border: 1px solid #292929;
+  padding: 0.35rem 0.75rem;
+  border-radius: 999px;
+}
+
+.cro-lightbox__btn {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  border: 1px solid #292929;
+  background: rgba(22, 22, 22, 0.9);
+  color: #ffffff;
+  font-size: 1.1rem;
+  display: grid;
+  place-items: center;
+  cursor: pointer;
+  transition: border-color 150ms ease, background-color 150ms ease;
+}
+
+.cro-lightbox__btn:hover {
+  border-color: #189312;
+  background: #1c1c1c;
+}
+
+.cro-lightbox__stage {
+  position: relative;
+  max-width: 92vw;
+  max-height: 82vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: auto;
+}
+
+.cro-lightbox__img {
+  max-width: 100%;
+  max-height: 80vh;
+  border-radius: 12px;
+  object-fit: contain;
+  transition: transform 200ms ease;
+  user-select: none;
+}
+
+.cro-lightbox__img.is-zoomed {
+  transform: scale(1.65);
+  cursor: zoom-out;
+}
+
+.cro-lightbox__caption {
+  margin-top: 0.85rem;
+  color: #d0d0d0;
+  font-size: 0.875rem;
+  text-align: center;
+  max-width: 70ch;
+}
+
+.cro-lightbox__nav {
+  position: fixed;
+  top: 50%;
+  transform: translateY(-50%);
+  z-index: 2;
+}
+
+.cro-lightbox__nav--prev { right: 1.25rem; }
+.cro-lightbox__nav--next { left: 1.25rem; }
+
+@media (max-width: 640px) {
+  .cro-lightbox__nav {
+    top: auto;
+    bottom: 1.25rem;
+    transform: none;
+  }
+}

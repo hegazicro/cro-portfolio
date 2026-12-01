@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="600" viewBox="0 0 600 600" fill="none">
+  <rect width="600" height="600" fill="#f1f3f5"/>
+  <ellipse cx="300" cy="530" rx="140" ry="18" fill="#000000" fill-opacity="0.08"/>
+  <!-- Back View Hoodie -->
+  <path d="M250 156L164 186L108 358L154 374L198 248V492C198 504 208 514 220 514H380C392 514 402 504 402 492V248L446 374L492 358L436 186L350 156H250Z" fill="#171717"/>
+  <path d="M230 158C236 96 266 76 300 76C334 76 364 96 370 158C354 182 246 182 230 158Z" fill="#202020" stroke="#333333" stroke-width="2"/>
+  <rect x="200" y="484" width="200" height="28" rx="6" fill="#111111" stroke="#2a2a2a"/>
+  <line x1="252" y1="210" x2="348" y2="210" stroke="#2c2c2c" stroke-width="2" stroke-dasharray="6 4"/>
+</svg>

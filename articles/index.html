@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#080808" />
+  <title>المقالات والرؤى في CRO وتجربة المستخدم | محمد حجازي</title>
+  <meta name="description" content="مقالات ورؤى عملية عن تحسين معدلات التحويل، وتصميم التجارب الرقمية، وفهم سلوك المستخدم واختبارات A/B." />
+  <link rel="stylesheet" href="../assets/fonts/fonts.css" />
+  <link rel="stylesheet" href="../css/main.css" />
+  <link rel="stylesheet" href="../css/articles.css" />
+  <script type="module" src="../js/project-header.js" defer></script>
+</head>
+<body>
+  <header id="project-header" class="site-header site-header--project">
+    <div class="container header-inner">
+      <a href="../index.html" class="brand-mark" aria-label="محمد حجازي - الرئيسية">
+        <span class="brand-dot" aria-hidden="true"></span>
+        <span>محمد حجــــازي</span>
+      </a>
+      <div class="header-actions">
+        <a href="https://wa.me/201206097481?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%85%D8%AD%D9%85%D8%AF%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D8%B7%D9%84%D8%A8%20%D8%AA%D8%AD%D9%84%D9%8A%D9%84%20%D9%85%D8%AC%D8%A7%D9%86%D9%8A%20%D9%84%D9%85%D9%88%D9%82%D8%B9%D9%8A." target="_blank" rel="noopener noreferrer" class="btn btn--primary btn--header-cta">
+          اطلب تحليل مجاني لموقعك
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="section">
+      <div class="container">
+        <header class="section-header articles-hero">
+          <div class="section-eyebrow">
+            <span class="section-index">01</span>
+            <span class="ar-eyebrow-label">المقالات والأفكار</span>
+          </div>
+          <h1 class="section-title kashida-heading">أفكار وتجارب في عالم <span class="text-accent">CRO</span> وتجربة المستخدم</h1>
+          <p class="section-subtitle">مقالات ورؤى عملية عن تحسين معدلات التحويل، وتصميم التجارب الرقمية، وفهم سلوك المستخدم.</p>
+        </header>
+
+        <div class="work-filters" id="all-articles-filters" aria-label="تصفية المقالات حسب التصنيف">
+          <button type="button" class="work-filter-btn is-active" data-cat="الكل">الكل</button>
+        </div>
+
+        <div class="articles-listing-grid" id="all-articles-grid">
+          <p class="card-body">لا توجد مقالات منشورة حالياً.</p>
+        </div>
+
+        <div class="cta-group" style="margin-top: 2.5rem; justify-content: flex-start;">
+          <a href="../index.html" class="btn btn--secondary">العودة إلى الرئيسية</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="brand-footer">
+    <div class="container">
+      <div class="brand-footer__wordmark">محمد حجــــازي</div>
+      <div class="brand-footer__bottom">
+        <span>© 2026 محمد حجازي - جميع الحقوق محفوظة</span>
+        <a href="../index.html" class="brand-footer__link">العودة إلى الرئيسية</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      const btns = document.querySelectorAll('#all-articles-filters .work-filter-btn');
+      const cards = document.querySelectorAll('#all-articles-grid .editorial-card');
+      btns.forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const cat = btn.getAttribute('data-cat');
+          btns.forEach((b) => b.classList.toggle('is-active', b === btn));
+          cards.forEach((card) => {
+            card.style.display = (cat === 'الكل' || card.getAttribute('data-category') === cat) ? '' : 'none';
+          });
+        });
+      });
+    })();
+  </script>
+</body>
+</html>

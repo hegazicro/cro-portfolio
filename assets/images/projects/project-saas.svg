@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="400" viewBox="0 0 640 400" fill="none">
+  <rect width="640" height="400" fill="#111111"/>
+  <rect x="44" y="36" width="552" height="328" rx="12" fill="#161616" stroke="#292929"/>
+  <!-- Above the fold value proposition wireframe -->
+  <rect x="170" y="76" width="300" height="10" rx="5" fill="#189312" fill-opacity="0.35"/>
+  <rect x="120" y="104" width="400" height="22" rx="6" fill="#FFFFFF" fill-opacity="0.88"/>
+  <rect x="160" y="138" width="320" height="14" rx="5" fill="#A0A0A0" fill-opacity="0.45"/>
+  <rect x="235" y="176" width="170" height="36" rx="18" fill="#189312"/>
+  <!-- Value cards below fold -->
+  <rect x="76" y="240" width="152" height="96" rx="8" fill="#111111" stroke="#292929"/>
+  <rect x="244" y="240" width="152" height="96" rx="8" fill="#111111" stroke="#189312" stroke-opacity="0.6"/>
+  <rect x="412" y="240" width="152" height="96" rx="8" fill="#111111" stroke="#292929"/>
+  <circle cx="102" cy="266" r="8" fill="#189312" fill-opacity="0.25"/>
+  <circle cx="270" cy="266" r="8" fill="#189312"/>
+  <circle cx="438" cy="266" r="8" fill="#189312" fill-opacity="0.25"/>
+</svg>

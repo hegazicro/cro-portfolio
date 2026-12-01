@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="220" viewBox="0 0 680 220" fill="none">
+  <rect width="680" height="220" rx="14" fill="#111111" stroke="#292929"/>
+  <text x="340" y="36" text-anchor="middle" fill="#FFFFFF" font-family="sans-serif" font-size="16" font-weight="700">كيف يعمل سجل المشاريع المركزي</text>
+  <rect x="40" y="78" width="175" height="90" rx="10" fill="#161616" stroke="#189312"/>
+  <text x="127" y="118" text-anchor="middle" fill="#189312" font-family="monospace" font-size="13">js/data/projects.js</text>
+  <text x="127" y="142" text-anchor="middle" fill="#A0A0A0" font-family="sans-serif" font-size="12">إضافة بيانات المشروع</text>
+  <path d="M225 123H260" stroke="#189312" stroke-width="2.5"/>
+  <rect x="265" y="78" width="165" height="90" rx="10" fill="#161616" stroke="#292929"/>
+  <text x="347" y="118" text-anchor="middle" fill="#FFFFFF" font-family="monospace" font-size="12">projects-renderer.js</text>
+  <text x="347" y="142" text-anchor="middle" fill="#A0A0A0" font-family="sans-serif" font-size="12">قراءة وإنشاء البطاقات</text>
+  <path d="M440 123H475" stroke="#189312" stroke-width="2.5"/>
+  <rect x="480" y="78" width="160" height="90" rx="10" fill="#161616" stroke="#189312"/>
+  <text x="560" y="118" text-anchor="middle" fill="#FFFFFF" font-family="monospace" font-size="13">index.html #work</text>
+  <text x="560" y="142" text-anchor="middle" fill="#A0A0A0" font-family="sans-serif" font-size="12">ظهور تلقائي بالصفحة</text>
+</svg>
